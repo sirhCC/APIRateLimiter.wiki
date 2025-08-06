@@ -1,4 +1,3 @@
-# 🧪 Testing Guide
 
 Comprehensive guide to testing the API Rate Limiter service, including unit tests, integration tests, load testing, and quality assurance.
 
