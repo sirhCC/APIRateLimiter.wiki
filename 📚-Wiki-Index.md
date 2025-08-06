@@ -1,4 +1,3 @@
-# 📚 Wiki Index
 
 Welcome to the complete documentation for the API Rate Limiter service. This index provides organized access to all documentation sections.
 
