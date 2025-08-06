@@ -2,79 +2,91 @@
 
 Welcome to the complete documentation for the API Rate Limiter service. This index provides organized access to all documentation sections.
 
-## 🗂️ Documentation Structure
+## 🗂️ Available Documentation
 
 ### 🚀 Getting Started
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [Quick Start Guide](./Getting-Started/Quick-Start.md) | 5-minute setup and testing | New users |
 | [Installation Guide](./Getting-Started/Installation.md) | Detailed installation across platforms | Developers |
-| [Configuration Guide](./Getting-Started/Configuration.md) | Environment and security setup | System administrators |
-| [First Steps](./Getting-Started/First-Steps.md) | Initial configuration walkthrough | All users |
 
 ### 🏗️ Architecture & Design
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [System Overview](./Architecture/System-Overview.md) | High-level architecture and components | Architects, developers |
-| [Rate Limiting Algorithms](./Architecture/Rate-Limiting-Algorithms.md) | Algorithm details and performance | Technical teams |
-| [Data Flow](./Architecture/Data-Flow.md) | Request processing pipeline | Developers |
-| [Performance Design](./Architecture/Performance-Design.md) | Optimization patterns and strategies | Performance engineers |
 
 ### 📖 API Documentation
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [API Reference](./API/API-Reference.md) | Complete endpoint documentation | Developers, integrators |
-| [Authentication](./API/Authentication.md) | JWT and API key implementation | Security teams |
-| [Rate Limiting](./API/Rate-Limiting.md) | Rate limiting behavior and headers | API consumers |
-| [Error Handling](./API/Error-Handling.md) | Error codes and response formats | Developers |
 
-### 🔐 Security
+### � Security
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [Security Overview](./Security/Security-Overview.md) | Comprehensive security features | Security teams |
-| [JWT Authentication](./Security/JWT-Authentication.md) | JSON Web Token implementation | Developers |
-| [API Key Management](./Security/API-Key-Management.md) | Multi-tier API key system | API managers |
-| [Best Practices](./Security/Best-Practices.md) | Security recommendations | All teams |
 
 ### 🛠️ Deployment
 | Document | Description | Audience |
 |----------|-------------|----------|
-| [Local Development](./Deployment/Local-Development.md) | Development environment setup | Developers |
-| [Docker Deployment](./Deployment/Docker-Deployment.md) | Container-based deployment | DevOps teams |
 | [Production Setup](./Deployment/Production-Setup.md) | Production deployment guide | Operations teams |
-| [Scaling & High Availability](./Deployment/Scaling.md) | Distributed deployment | Platform engineers |
 
 ### 📊 Monitoring & Analytics
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [Dashboard Guide](./Monitoring/Dashboard-Guide.md) | Interactive web dashboard | All users |
-| [Metrics & Statistics](./Monitoring/Metrics.md) | Performance monitoring | Operations teams |
-| [Health Checks](./Monitoring/Health-Checks.md) | System health monitoring | DevOps teams |
-| [Troubleshooting](./Monitoring/Troubleshooting.md) | Common issues and solutions | Support teams |
 
 ### 🧪 Testing & Quality
 | Document | Description | Audience |
 |----------|-------------|----------|
 | [Testing Guide](./Testing/Testing-Guide.md) | Comprehensive testing documentation | QA teams |
-| [Test Results](./Testing/Test-Results.md) | Current test status and coverage | All teams |
-| [Quality Assurance](./Testing/Quality-Assurance.md) | QA processes and standards | QA teams |
-| [Load Testing](./Testing/Load-Testing.md) | Performance and load testing | Performance teams |
+
+## 📝 Coming Soon
+
+### 🚀 Getting Started (Additional)
+- Configuration Guide - Environment and security setup
+- First Steps - Initial configuration walkthrough
+
+### 🏗️ Architecture & Design (Additional)
+- Rate Limiting Algorithms - Algorithm details and performance
+- Data Flow - Request processing pipeline
+- Performance Design - Optimization patterns and strategies
+
+### 📖 API Documentation (Additional)
+- Authentication - JWT and API key implementation
+- Rate Limiting - Rate limiting behavior and headers
+- Error Handling - Error codes and response formats
+
+### 🔐 Security (Additional)
+- JWT Authentication - JSON Web Token implementation
+- API Key Management - Multi-tier API key system
+- Best Practices - Security recommendations
+
+### 🛠️ Deployment (Additional)
+- Local Development - Development environment setup
+- Docker Deployment - Container-based deployment
+- Scaling & High Availability - Distributed deployment
+
+### 📊 Monitoring & Analytics (Additional)
+- Metrics & Statistics - Performance monitoring
+- Health Checks - System health monitoring
+- Troubleshooting - Common issues and solutions
+
+### 🧪 Testing & Quality (Additional)
+- Test Results - Current test status and coverage
+- Quality Assurance - QA processes and standards
+- Load Testing - Performance and load testing
 
 ### 🔧 Development
-| Document | Description | Audience |
-|----------|-------------|----------|
-| [Development Guide](./Development/Development-Guide.md) | Contributing and development workflow | Contributors |
-| [Code Architecture](./Development/Code-Architecture.md) | Codebase structure and patterns | Developers |
-| [Adding Features](./Development/Adding-Features.md) | How to extend the system | Contributors |
-| [TypeScript Guide](./Development/TypeScript-Guide.md) | TypeScript patterns and practices | Developers |
+- Development Guide - Contributing and development workflow
+- Code Architecture - Codebase structure and patterns
+- Adding Features - How to extend the system
+- TypeScript Guide - TypeScript patterns and practices
 
 ### 📋 Reference
-| Document | Description | Audience |
-|----------|-------------|----------|
-| [Configuration Reference](./Reference/Configuration-Reference.md) | Complete configuration options | System administrators |
-| [CLI Commands](./Reference/CLI-Commands.md) | Command-line tools and scripts | Operations teams |
-| [Environment Variables](./Reference/Environment-Variables.md) | All environment configuration | All teams |
-| [Troubleshooting Guide](./Reference/Troubleshooting-Guide.md) | Common issues and solutions | Support teams |
+- Configuration Reference - Complete configuration options
+- CLI Commands - Command-line tools and scripts
+- Environment Variables - All environment configuration
+- Troubleshooting Guide - Common issues and solutions
 
 ## 🎯 Quick Access by Role
 
